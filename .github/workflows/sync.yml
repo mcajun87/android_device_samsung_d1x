@@ -1,4 +1,4 @@
-name: Rocky7842_lineage-vendor_samsung_d1x Sync
+name: lineage-vendor_samsung_d1x Sync
 
 permissions:
   contents: write
