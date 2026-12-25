@@ -27,10 +27,6 @@ vendor/firmware/bcm4375B1_murata.hcd
 vendor/firmware/bcm4375B1_semco.hcd
 vendor/firmware/bcm4375B1_semco_sem.hcd
 
-## Camera - from d1x - N971NKSU2GULF
-vendor/lib64/hw/camera.exynos9825.so|63a55d3796921c03c331a63fa57cd17987442677
-vendor/lib64/libexynoscamera3.so|45ccf1a42bba2d759c802b02ef2f7fb3f3e3fb2e|45ccf1a42bba2d759c802b02ef2f7fb3f3e3fb2e
-
 ## Camera Firmware
 vendor/firmware/fimc_is_fw_mcu.bin
 vendor/firmware/fimc_is_lib.bin
@@ -121,13 +117,6 @@ vendor/tee/00000000-0000-0000-0000-505256544545
 vendor/tee/00000000-0000-0000-0000-564c544b5052
 vendor/tee/00000000-0000-0000-0000-657365447276
 vendor/tee/driver/00000000-0000-0000-0000-53626f786476
-
-## VaultKeeper
-vendor/bin/vaultkeeperd
-vendor/etc/init/vaultkeeper_common.rc
-vendor/lib64/libstork_shared.so
-vendor/lib64/libvkmanager_vendor.so
-vendor/lib64/libvkservice.so
 
 ## Wi-Fi
 vendor/firmware/bcmdhd_clm.blob
